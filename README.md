@@ -1,5 +1,5 @@
-# BookHub_Backend
-Backend_API for the bookhubSystem
+# Mwandishi_Book_Buyer_Backend
+Backend_API for the Mwandishi_Book_Buyer
 
 <div align="center">
 
