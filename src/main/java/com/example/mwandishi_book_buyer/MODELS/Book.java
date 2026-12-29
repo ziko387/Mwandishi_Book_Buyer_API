@@ -19,8 +19,8 @@ public class Book {
     private UUID id;
     private  String Title;
     private String year_of_publish;
-    private String Author;
-    private LocalDate Published_at=LocalDate.now();
+    private  String Author;
+    private final LocalDate Published_at=LocalDate.now();
     private String Upload_book;
     private String image1;
     private String image2;
